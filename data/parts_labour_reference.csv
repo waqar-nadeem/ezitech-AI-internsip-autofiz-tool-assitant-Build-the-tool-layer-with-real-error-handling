@@ -1,0 +1,26 @@
+record_type,code,name,system,vehicle_category,unit_price_usd,standard_hours,hourly_rate_usd,stock_status,is_synthetic
+part,BRK-PAD-F01,Front Ceramic Brake Pad Set,brakes,sedan,58.0,1.2,85.0,in_stock,True
+part,BRK-PAD-F02,Front Heavy-Duty Brake Pad Set,brakes,suv,74.5,1.5,85.0,in_stock,True
+part,BRK-PAD-R01,Rear Brake Pad Set,brakes,universal,49.0,1.1,85.0,in_stock,True
+part,BRK-ROT-F01,Front Vented Brake Rotor (Pair),brakes,sedan,112.0,1.6,85.0,in_stock,True
+part,BRK-FLD-DOT4,DOT 4 Synthetic Brake Fluid (1L),brakes,universal,14.5,0.6,85.0,in_stock,True
+part,OIL-5W30-SYN,Full Synthetic Engine Oil 5W-30 (5L),general_maintenance,universal,42.0,0.5,80.0,in_stock,True
+part,FLT-OIL-101,Spin-On Engine Oil Filter,general_maintenance,universal,12.0,0.5,80.0,in_stock,True
+part,FLT-AIR-202,Engine Intake Air Filter,general_maintenance,sedan,19.5,0.3,80.0,in_stock,True
+part,FLT-CAB-303,Activated Carbon Cabin Air Filter,general_maintenance,universal,22.0,0.3,80.0,low_stock,True
+part,SPK-IRID-04,Iridium Spark Plug (Set of 4),general_maintenance,hatchback,46.0,1.0,85.0,in_stock,True
+part,BAT-12V-60AH,12V 60Ah Maintenance-Free AGM Battery,electrical_battery,sedan,135.0,0.5,85.0,in_stock,True
+part,ALT-120A-01,Remanufactured 120A Alternator,electrical_battery,sedan,215.0,1.8,90.0,low_stock,True
+part,STR-MTR-09,12V Starter Motor Assembly,electrical_battery,suv,185.0,1.7,90.0,in_stock,True
+part,RAD-ALU-401,Aluminum Core Radiator,engine_cooling,sedan,178.0,2.4,90.0,in_stock,True
+part,THM-HSG-112,Thermostat & Gasket Assembly,engine_cooling,universal,34.0,1.3,90.0,in_stock,True
+part,WTR-PMP-210,Engine Water Pump Kit,engine_cooling,suv,96.0,2.8,90.0,backorder,True
+part,CLT-OAT-5L,Premixed OAT Engine Coolant (5L),engine_cooling,universal,21.0,0.7,85.0,in_stock,True
+part,SUS-STR-F01,Front Strut & Coil Assembly (Single),suspension_steering,sedan,142.0,1.8,90.0,in_stock,True
+part,SUS-TIE-08,Outer Tie Rod End,suspension_steering,universal,31.0,0.9,90.0,in_stock,True
+part,SUS-WBH-15,Front Wheel Hub & Bearing Unit,suspension_steering,suv,118.0,1.6,90.0,in_stock,True
+part,EXH-O2S-01,Upstream Heated Oxygen (O2) Sensor,fuel_exhaust,universal,68.0,0.8,90.0,in_stock,True
+part,FUL-PMP-77,In-Tank Electric Fuel Pump Module,fuel_exhaust,sedan,165.0,2.1,95.0,low_stock,True
+labour_op,LAB-DIAG-GEN,General OBD-II & Visual Diagnostic Inspection,general_maintenance,universal,0.0,1.0,85.0,n/a,True
+labour_op,LAB-ALGN-4W,Four-Wheel Laser Alignment,suspension_steering,universal,0.0,1.0,85.0,n/a,True
+labour_op,LAB-HV-ISO,Hybrid/EV High-Voltage De-energize & Isolation Check,high_voltage_hybrid_ev,universal,0.0,0.8,110.0,n/a,True
