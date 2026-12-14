@@ -3,7 +3,7 @@
 > **Disclaimer:** All workshop notes, vehicle labels, parts SKUs, and labour figures in this repository are **100% synthetically generated** (`is_synthetic = True`). No real customer names, phone numbers, VINs, or vehicle registration plates are used anywhere.
 
 ## Overview
-AutoFix Workshop's front desk writes repair job cards by hand and frequently omits replacement part SKUs, standard labour-hour estimates, and mandatory workshop safety precautions. This repository contains **Task 1** (Tool Contracts & Synthetic Sample Data) and **Task 2** (Safe, UI-Independent Tool Layer with Real Error Handling, File Logging & Pytest Suite).
+AutoFix Workshop's front desk writes repair job cards by hand and frequently omits replacement part SKUs, standard labour-hour estimates, and mandatory workshop safety precautions. This repository contains **Task 12** (Tool Contracts & Synthetic Sample Data) and **Task 13** (Safe, UI-Independent Tool Layer with Real Error Handling, File Logging & Pytest Suite).
 
 ---
 
@@ -33,7 +33,7 @@ AutoFix Workshop's front desk writes repair job cards by hand and frequently omi
 
 ---
 
-## Tool Layer (`tools/workshop_tools.py`) — Task 2
+## Tool Layer (`tools/workshop_tools.py`) — Task 13
 All three tools are implemented as plain, UI-independent Python functions reading `data/parts_labour_reference.csv`:
 
 1. **`parts_lookup(query, vehicle_category="universal", max_results=5)`**
@@ -89,7 +89,7 @@ tests/test_workshop_tools.py::test_tool_calls_are_logged_with_timestamp_input_an
 
 ---
 
-## Tool Contracts Summary (Task 1)
+## Tool Contracts Summary
 Full JSON schemas and boundary specifications are documented in [contracts/tool_contracts.md](contracts/tool_contracts.md).
 
 - **`parts_lookup`**: Inputs (`query`, `vehicle_category`, `max_results`) -> Outputs (`status`, `matches`, `disclaimer`, `error`). Errors: `INVALID_QUERY`, `INVALID_CATEGORY`, `INVALID_MAX_RESULTS`, `PART_NOT_FOUND`, `AMBIGUOUS_PART`, `CATALOG_UNAVAILABLE`.
